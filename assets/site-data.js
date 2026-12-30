@@ -6,7 +6,7 @@ window.ROZ = {
   years: '25+',                 // years of commercial and hospitality experience
   followers: '61K',             // Instagram followers, rounded
   'followers-exact': '60.9K',   // Instagram followers as Instagram shows them
-  places: '86'                  // countries and territories on the map
+  places: '88'                  // countries and territories on the map
 };
 document.querySelectorAll('[data-site]').forEach(function (el) {
   var v = window.ROZ[el.getAttribute('data-site')];
