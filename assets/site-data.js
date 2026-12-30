@@ -4,7 +4,8 @@ window.ROZ = {
   sales: '$350M+',              // cumulative real estate transaction value, short form
   'sales-words': '$350 million', // the same figure written out in sentences
   years: '25+',                 // years of commercial and hospitality experience
-  followers: '60K',             // Instagram followers
+  followers: '61K',             // Instagram followers, rounded
+  'followers-exact': '60.9K',   // Instagram followers as Instagram shows them
   places: '86'                  // countries and territories on the map
 };
 document.querySelectorAll('[data-site]').forEach(function (el) {
