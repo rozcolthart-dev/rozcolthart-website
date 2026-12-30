@@ -18,6 +18,73 @@
     X-Robots-Tag = "noindex, nofollow"
 
 # ---------------------------------------------------------------
+# HOLDING PAGE MODE
+# While the site is being finished, only the holding page (/), the link in bio
+# (/links), the free tools page and the contact page are open. Every other page
+# goes back to the holding page. To launch the full site: delete this block and
+# swap index.html for home.html.
+# ---------------------------------------------------------------
+[[redirects]]
+  from = "/home"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/home.html"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/about"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/about.html"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/positive-psychology"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/positive-psychology.html"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/commercial-leadership"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/commercial-leadership.html"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/salon-studios"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/salon-studios.html"
+  to = "/"
+  status = 302
+  force = true
+
+# ---------------------------------------------------------------
 # Link in bio: every old or short address lands on the same page.
 # Put rozcolthart.com/links in your Instagram bio.
 # ---------------------------------------------------------------
