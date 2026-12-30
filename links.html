@@ -5,73 +5,130 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Roz Colthart, MSc MBA | Links</title>
-<meta name="description" content="Psychology for smart people who want to get the most from life. Links from Roz Colthart.">
+<meta name="description" content="Everything in life is psychology. Links from Roz Colthart, MSc MBA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Poppins:wght@300;400;500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Open+Sans:wght@300;400;500;600&amp;display=swap">
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#F8F8F5;color:#111;font-family:'Poppins',system-ui,sans-serif;font-weight:300}
-img{max-width:100%;display:block}
-h1,h2{font-family:'Libre Baskerville',Georgia,serif;font-weight:400;margin:0}
-h1{letter-spacing:-0.025em}h2{letter-spacing:-0.015em}
+body{margin:0;background:#F8F8F5;color:#111;font-family:'Open Sans',system-ui,sans-serif;font-weight:400;letter-spacing:-0.01em}
+img{max-width:100%;height:auto;display:block}
 p{margin:0}
-a{color:#3F6FA8}
-.card{width:100%;background:transparent;border:1px solid #9DBDE3;border-radius:24px;padding:28px 24px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
-.label{font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#3F6FA8;font-weight:500}
-.card p{font-size:15px;line-height:1.7;color:#444}
-.btn{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;padding:10px 22px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-size:15px;font-weight:500;margin-top:6px}
-.btn small{font-size:12px;font-weight:300;opacity:.8}
-.btn:focus-visible,.more a:focus-visible{outline:2px solid #3F6FA8;outline-offset:3px}
-.more a{display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border:1px solid #111;border-radius:999px;color:#111;text-decoration:none;font-size:15px;background:#fff}
+a{color:inherit}
+.serif{font-family:'Libre Baskerville',Georgia,serif;font-weight:400;letter-spacing:-0.05em;margin:0}
+.blue{color:#6B9BD1;font-style:italic}
+.label{font-size:11px;letter-spacing:0.06em;text-transform:uppercase;font-weight:600}
+main{max-width:480px;margin:0 auto;padding:18px 18px 40px;display:flex;flex-direction:column;gap:16px}
+.top{display:flex;justify-content:space-between;color:#3F6FA8;padding:4px 2px 6px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 132px;gap:14px;align-items:end;padding:6px 2px 4px}
+.hero h1{font-size:40px;line-height:1.02}
+.photo{position:relative;padding:0 0 10px 10px}
+.photo::before{content:"";position:absolute;inset:10px 10px 0 0;background:#F6F2B5;border-radius:999px 999px 0 0}
+.photo img{position:relative;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:999px 999px 0 0}
+.who{font-size:14px;line-height:1.6;color:#444;padding:0 2px}
+.who strong{color:#111;font-weight:600}
+
+/* cards */
+.card{border-radius:26px;padding:26px 22px;display:flex;flex-direction:column;gap:12px;text-decoration:none}
+.card p{font-size:14.5px;line-height:1.65}
+.card h2{font-size:30px;line-height:1.08}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:10px 12px 10px 22px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;margin-top:4px}
+.btn .arrow{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex-shrink:0;font-size:16px}
+.btn small{display:block;font-size:11.5px;font-weight:400;opacity:.75;margin-top:1px}
+.btn:focus-visible,.row:focus-visible,.tool:focus-visible{outline:2px solid #3F6FA8;outline-offset:3px}
+
+.reset{background:#111;color:#fff}
+.reset .label{color:#F6F2B5}
+.reset p{color:rgba(255,255,255,.78)}
+.reset .mock{background:#F8F8F5;border-radius:16px;margin:4px 0}
+.reset .btn{background:#F6F2B5;color:#111}
+.reset .btn .arrow{background:#111;color:#F6F2B5}
+
+.book{background:#F6F2B5}
+.book .label{color:#3F6FA8}
+.book .inner{display:grid;grid-template-columns:1fr 118px;gap:14px;align-items:center}
+.book p{color:#333}
+.book .btn{background:#111;color:#fff}
+.book .btn .arrow{background:#F6F2B5;color:#111}
+
+.tools{background:#fff;border:1px solid #D6E2F1}
+.tools .label{color:#3F6FA8}
+.tools p{color:#444}
+.toollist{display:flex;flex-direction:column;margin:4px 0 2px;border-top:1px solid rgba(17,17,17,.1)}
+.tool{display:flex;align-items:center;gap:14px;min-height:52px;padding:8px 2px;border-bottom:1px solid rgba(17,17,17,.1);text-decoration:none;font-size:15px}
+.tool .n{font-family:'Libre Baskerville',Georgia,serif;color:#6B9BD1;font-size:14px;width:22px}
+.tool .t{flex:1}
+.tool .go{color:#6B9BD1}
+.tools .btn{background:#6B9BD1;color:#fff}
+.tools .btn .arrow{background:#fff;color:#3F6FA8}
+
+/* more */
+.more{display:flex;flex-direction:column;gap:0;margin-top:10px}
+.more h2{font-size:24px;margin:0 2px 10px}
+.row{display:flex;align-items:center;justify-content:space-between;min-height:56px;padding:0 4px;border-top:1px solid rgba(17,17,17,.12);text-decoration:none;font-size:15px}
+.row:last-child{border-bottom:1px solid rgba(17,17,17,.12)}
+.row span:last-child{color:#6B9BD1}
+.foot{text-align:center;font-size:13px;color:#666;padding-top:14px;line-height:1.6}
+.foot a{color:#3F6FA8;font-weight:600;text-decoration:none}
 </style>
 </head>
 <body>
-<main style="max-width: 460px; margin: 0 auto; padding: 32px 20px 48px; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center">
+<main>
 
-<div style="width: 78%; max-width: 320px">
-<img src="assets/linkinbio-header.jpg" alt="Roz Colthart sitting on an outdoor chair beside her laptop" width="900" height="1125" style="width: 100%; height: auto; border-radius: 999px 999px 0 0">
-</div>
-<h1 style="font-size: 26px; line-height: 1.25">Roz Colthart, MSc MBA</h1>
-<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.6; color: #444">
-<p>✨ Psychology for smart people who want to get the most from life</p>
-<p>🧠 Build confidence, resilience and enjoy the life you've built</p>
-</div>
+<div class="top label"><span>@roz_colthart</span><span>Psychology of wellbeing</span></div>
 
-<section class="card" aria-labelledby="reset-title">
-<div class="label">New: founding cohort</div>
-<h2 id="reset-title" style="font-size: 24px; line-height: 1.3">Gen X Life Reset<br><span style="font-size: 18px; color: #555">Founding Members</span></h2>
+<header class="hero">
+<h1 class="serif">Everything in life is <span class="blue">psychology.</span></h1>
+<div class="photo"><img src="assets/linkinbio-header.jpg" alt="Roz Colthart sitting on an outdoor chair beside her laptop" width="900" height="1125"></div>
+</header>
+<p class="who"><strong>Roz Colthart, MSc MBA.</strong> Psychology for smart people who want to get the most from life. Build confidence, resilience and enjoy the life you've built.</p>
+
+<section class="card reset" aria-labelledby="reset-title">
+<div class="label">New · Founding cohort</div>
+<h2 id="reset-title" class="serif">Gen X Life <span style="font-style: italic">Reset</span></h2>
 <p>If something feels missing and you don't feel as happy or fulfilled as you expected to by now, this guided 90 minute reset uses evidence based positive psychology tools to help you understand where you are, reconnect with what matters and decide what comes next.</p>
+<img class="mock" src="assets/life-reset-mockup.jpg" alt="The Gen X Life Reset workbook shown on a computer, tablet and phone" width="1000" height="750" loading="lazy">
 <p>Be one of the founding members to get access and extra bonuses.</p>
-<img src="assets/life-reset-mockup.jpg" alt="The Gen X Life Reset workbook shown on a computer, tablet and phone" width="1000" height="750" loading="lazy" style="width: 100%; height: auto">
-<a class="btn" href="https://lifereset.rozcolthart.com/founding50waitlist">Join the waitlist here →<small>Special bonuses for the first 50</small></a>
+<a class="btn" href="https://lifereset.rozcolthart.com/founding50waitlist"><span>Join the waitlist here<small>Special bonuses for the first 50</small></span><span class="arrow" aria-hidden="true">→</span></a>
 </section>
 
-<section class="card" aria-labelledby="book-title">
+<section class="card book" aria-labelledby="book-title">
 <div class="label">Reader feedback</div>
-<h2 id="book-title" style="font-size: 24px; line-height: 1.3">Help me shape my book</h2>
-<img src="assets/who-writes-the-rules-book.jpg" alt="Who Writes the Rules? How to Believe in Yourself and Dare to Live Differently, by Roz Colthart" width="720" height="1112" loading="lazy" style="width: 62%; height: auto">
+<div class="inner">
+<h2 id="book-title" class="serif">Help me shape my <span class="blue" style="color: #3F6FA8">book</span></h2>
+<img src="assets/who-writes-the-rules-book.jpg" alt="Who Writes the Rules? How to Believe in Yourself and Dare to Live Differently, by Roz Colthart" width="720" height="1112" loading="lazy" style="mix-blend-mode: multiply">
+</div>
 <p>Want to read my book before it’s published?</p>
 <p>I’m looking for a small group of readers to give me feedback on my new book, <em>Who Writes the Rules? How to Believe in Yourself and Dare to Live Differently</em>, before publication.</p>
 <p>If you’ve ever questioned the path you’re on, allowed self doubt to hold you back or wondered what life might look like if you stopped worrying about what others expected of you, I’d love your input.</p>
-<a class="btn" href="https://rozcolthart.myflodesk.com/booksignup">I'd love to help! →</a>
+<a class="btn" href="https://rozcolthart.myflodesk.com/booksignup"><span>I'd love to help!</span><span class="arrow" aria-hidden="true">→</span></a>
 </section>
 
-<section class="card" aria-labelledby="tools-title">
+<section class="card tools" aria-labelledby="tools-title">
 <div class="label">Free</div>
-<h2 id="tools-title" style="font-size: 24px; line-height: 1.3">Your free psychology toolkit</h2>
-<p>Designed to get you moving in the right direction again. Whether it's confidence, self doubt, resilience, reaching a goal or making a decision, choose what you need and I'll point you in the right direction.</p>
-<img src="assets/roz-4.jpg" alt="Roz Colthart smiling on a sofa with her laptop" loading="lazy" style="width: 64%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 45%; border-radius: 999px 999px 0 0">
-<a class="btn" href="psychology-tools.html">Find the tool I need →<small>Evidence based tools</small></a>
+<h2 id="tools-title" class="serif">Your free psychology <span class="blue">toolkit</span></h2>
+<p>Designed to get you moving in the right direction again. Choose what you need and I'll point you in the right direction.</p>
+<nav class="toollist" aria-label="Free tools">
+<a class="tool" href="psychology-tools.html?tool=impostor"><span class="n">01</span><span class="t">Impostor syndrome</span><span class="go" aria-hidden="true">→</span></a>
+<a class="tool" href="psychology-tools.html?tool=confidence"><span class="n">02</span><span class="t">Building confidence</span><span class="go" aria-hidden="true">→</span></a>
+<a class="tool" href="psychology-tools.html?tool=goals"><span class="n">03</span><span class="t">Reaching a goal</span><span class="go" aria-hidden="true">→</span></a>
+<a class="tool" href="psychology-tools.html?tool=decisions"><span class="n">04</span><span class="t">Making a decision</span><span class="go" aria-hidden="true">→</span></a>
+<a class="tool" href="psychology-tools.html?tool=strengths"><span class="n">05</span><span class="t">Free strengths analysis</span><span class="go" aria-hidden="true">→</span></a>
+</nav>
+<a class="btn" href="psychology-tools.html"><span>Find the tool I need<small>Evidence based tools</small></span><span class="arrow" aria-hidden="true">→</span></a>
 </section>
 
-<section class="more" aria-label="More from Roz" style="width: 100%; display: flex; flex-direction: column; gap: 12px; margin-top: 10px">
-<h2 style="font-size: 20px; margin-bottom: 6px">Here for something else?</h2>
-<a href="contact.html?topic=speaking">Book me to speak or for a podcast</a>
-<a href="contact.html?topic=salon">Salon Studios Edinburgh waitlist</a>
-</section>
+<nav class="more" aria-label="More from Roz">
+<h2 class="serif">Here for something <span class="blue">else?</span></h2>
+<a class="row" href="contact.html?topic=speaking"><span>Book me to speak or for a podcast</span><span aria-hidden="true">→</span></a>
+<a class="row" href="contact.html?topic=salon"><span>Salon Studios Edinburgh waitlist</span><span aria-hidden="true">→</span></a>
+<a class="row" href="https://instagram.com/roz_colthart"><span>Follow me on Instagram</span><span aria-hidden="true">→</span></a>
+</nav>
 
-<a href="https://instagram.com/roz_colthart" style="font-size: 14px; color: #555; min-height: 44px; display: inline-flex; align-items: center">@roz_colthart</a>
+<p class="foot">Join <a href="https://instagram.com/roz_colthart"><span data-site="followers">60K</span>+ people</a> learning psychology for real life.</p>
 </main>
+<script src="assets/site-data.js"></script>
 </body>
 </html>
