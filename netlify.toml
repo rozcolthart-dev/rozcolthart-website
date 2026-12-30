@@ -17,6 +17,12 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
+# Virgin Gorda guide: share by link, kept out of Google (it shows a mobile number)
+[[headers]]
+  for = "/virgingorda*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 # ---------------------------------------------------------------
 # HOLDING PAGE MODE
 # While the site is being finished, only the holding page (/), the link in bio
@@ -92,6 +98,17 @@
   from = "/links"
   to = "/links.html"
   status = 200
+
+# Virgin Gorda guide
+[[redirects]]
+  from = "/virgingorda"
+  to = "/virgingorda.html"
+  status = 200
+
+[[redirects]]
+  from = "/virgin-gorda"
+  to = "/virgingorda"
+  status = 301
 
 [[redirects]]
   from = "/tools2"
