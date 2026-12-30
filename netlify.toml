@@ -1,0 +1,102 @@
+# Netlify settings for rozcolthart.com
+# The site is plain HTML: no build step. Netlify publishes this folder as it is,
+# and the Flodesk sign-up code lives in netlify/functions.
+
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# Keep the link-in-bio pages out of Google
+[[headers]]
+  for = "/links*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/psychology-tools*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# ---------------------------------------------------------------
+# Link in bio: every old or short address lands on the same page.
+# Put rozcolthart.com/links in your Instagram bio.
+# ---------------------------------------------------------------
+[[redirects]]
+  from = "/links"
+  to = "/links.html"
+  status = 200
+
+[[redirects]]
+  from = "/tools2"
+  to = "/links"
+  status = 301
+
+[[redirects]]
+  from = "/linkinbio"
+  to = "/links"
+  status = 301
+
+[[redirects]]
+  from = "/linkinbioold"
+  to = "/links"
+  status = 301
+
+[[redirects]]
+  from = "/bio"
+  to = "/links"
+  status = 301
+
+# Free tools form: same address as on Squarespace
+[[redirects]]
+  from = "/psychology-tools"
+  to = "/psychology-tools.html"
+  status = 200
+
+[[redirects]]
+  from = "/tools"
+  to = "/psychology-tools"
+  status = 301
+
+# ---------------------------------------------------------------
+# Old Squarespace pages, so existing links and Google results still work
+# ---------------------------------------------------------------
+[[redirects]]
+  from = "/lifereset"
+  to = "/positive-psychology#life-reset"
+  status = 301
+
+[[redirects]]
+  from = "/workwithroz"
+  to = "/contact"
+  status = 301
+
+[[redirects]]
+  from = "/roz-colthart"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/about-1"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/home2"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/aiforrealtors"
+  to = "/"
+  status = 301
+
+# The Luxury Hospitality page is now Commercial Leadership
+[[redirects]]
+  from = "/real-estate.html"
+  to = "/commercial-leadership"
+  status = 301
+
+[[redirects]]
+  from = "/real-estate"
+  to = "/commercial-leadership"
+  status = 301
